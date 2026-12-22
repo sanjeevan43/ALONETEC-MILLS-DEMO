@@ -1,20 +1,231 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ALONETEC MILLS | Dresses</title>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500&family=Jost:wght@300;400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css"></head><body>
-<header><a href="#top" class="brand"><img src="logo.png" alt="ALONETEC MILLS"><span>ALONETEC MILLS</span></a><nav><a href="#collection">Collection</a><a href="#story">Our Story</a><a href="#contact">Contact</a></nav></header>
-<canvas aria-hidden="true"></canvas>
-<div class="loader" role="status"><p>ALONETEC MILLS</p><div><i></i></div><span>0%</span></div>
-<main id="top">
-<section class="hero"><div class="glass"><h1>Made for your entrance</h1><p>Gowns shaped by silk and golden thread.</p><a class="btn" href="#collection">Shop the Collection</a></div></section>
-<section id="collection"><h2 class="glass">The Collection</h2><div class="grid"></div></section>
-<section id="story" ><div class="glass"><div class="photo">Photo: atelier or founder</div><h2>Our Story</h2><p>ALONETEC MILLS began in [city] in [year] with a simple belief: a dress should feel as considered on the inside as it looks from across the room.</p><p>[Add your founder’s story, what you make and who you make it for.]</p></div></section>
-<section id="craft" class="right"><div class="glass"><h2>Fabric and Craft</h2><div class="three">
- <article><h3>Fabric</h3><p>[Name your silks and satins, their weight, origin and why you chose them.]</p></article>
- <article><h3>Embroidery</h3><p>[Describe the threadwork, who does it and how long a piece takes.]</p></article>
- <article><h3>Fit and care</h3><p>[Explain made-to-measure options, alterations and garment care.]</p></article></div></div></section>
-<section id="contact"><div class="glass"><h2>Arrange a fitting</h2><p>[hello@yourbrand.com]<br>[+00 0000 000000]<br>[Studio address and opening hours]</p>
- <form><label>Name<input name="name" required autocomplete="name"></label><label>Email<input type="email" name="email" required autocomplete="email"></label><label>Message<textarea name="message" rows="4" required></textarea></label><button class="btn">Send message</button><output></output></form></div></section>
-</main>
-<footer><div class="glass"><p class="mark">ALONETEC MILLS</p><p>[Instagram] &nbsp; [Pinterest] &nbsp; [Shipping and returns] &nbsp; [Privacy]</p><p>© 2026 ALONETEC MILLS</p></div></footer>
-<script src="script.js"></script></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>ALONETEC MILLS | Luxury Fashion &amp; Bespoke Dresses</title>
+  <meta name="description" content="ALONETEC MILLS — Editorial luxury dresses, considered craftsmanship, and timeless silhouettes.">
+  <meta property="og:title" content="ALONETEC MILLS | Luxury Fashion &amp; Bespoke Dresses">
+  <meta property="og:description" content="Editorial luxury dresses, considered craftsmanship, and timeless silhouettes.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="logo.png">
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#top" class="brand" aria-label="ALONETEC MILLS Home">
+      <img src="logo.png" alt="ALONETEC MILLS logo" width="32" height="32">
+      <span>ALONETEC MILLS</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="primary-nav" class="site-nav" aria-label="Primary navigation">
+      <a href="#top" class="active">Home</a>
+      <a href="#collection">Collection</a>
+      <a href="#story">Our Story</a>
+      <a href="#craft">Craftsmanship</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <canvas aria-hidden="true"></canvas>
+
+  <div class="loader" role="status" aria-live="polite">
+    <img src="logo.png" alt="" width="48" height="48">
+    <p>ALONETEC MILLS</p>
+    <div class="loader-bar"><i></i></div>
+    <span>0%</span>
+  </div>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero" aria-label="Introduction">
+      <div class="card-surface hero-card reveal">
+        <p class="eyebrow">ALONETEC MILLS</p>
+        <h1>Made for your entrance</h1>
+        <p class="lead">Editorial silhouettes shaped with considered proportion, refined drape, and quiet luxury.</p>
+        <div class="cta-group">
+          <a class="btn btn-primary" href="#collection">Explore Collection</a>
+          <a class="btn btn-secondary" href="#story">Discover Our Story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" aria-labelledby="collection-heading">
+      <div class="section-head card-surface reveal">
+        <p class="eyebrow">The Collection</p>
+        <h2 id="collection-heading">Curated Silhouettes</h2>
+        <p class="muted">Sample editorial pieces shown below. Replace titles, categories, and descriptions with confirmed ALONETEC MILLS catalog details.</p>
+      </div>
+      <div class="grid" id="collection-grid"></div>
+    </section>
+
+    <!-- About ALONETEC MILLS -->
+    <section id="story" aria-labelledby="story-heading">
+      <div class="card-surface editorial-card reveal">
+        <div class="editorial-media">
+          <img src="frames/020.webp" alt="ALONETEC MILLS editorial silhouette" loading="lazy">
+        </div>
+        <div class="editorial-body">
+          <p class="eyebrow">Our Story</p>
+          <h2 id="story-heading">About ALONETEC MILLS</h2>
+          <p>ALONETEC MILLS began in <strong>[City — to be confirmed]</strong> in <strong>[Year — to be confirmed]</strong> with a simple philosophy: a garment should feel as considered on the inside as it looks from across the room.</p>
+          <p><strong>[Company Background &amp; Founder — editable]:</strong> Add your founder's story, atelier heritage, and who you design for.</p>
+          <p><strong>[Quality Commitment — editable]:</strong> Outline your approach to small-batch production, responsible sourcing, and lasting construction.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fabric & Craftsmanship -->
+    <section id="craft" class="right" aria-labelledby="craft-heading">
+      <div class="card-surface wide-card reveal">
+        <p class="eyebrow">Craftsmanship</p>
+        <h2 id="craft-heading">Fabric &amp; Craft</h2>
+        <div class="three-col">
+          <article>
+            <h3>Fabric &amp; Material Selection</h3>
+            <p>[Editable: Name your silks, satins, or milled textiles, their weight, origin, and why you chose them.]</p>
+          </article>
+          <article>
+            <h3>Embroidery &amp; Detailing</h3>
+            <p>[Editable: Describe the threadwork, hand-finishing, artisans involved, and hours invested per piece.]</p>
+          </article>
+          <article>
+            <h3>Fit &amp; Finishing</h3>
+            <p>[Editable: Explain made-to-measure options, internal structure, alterations, and garment care.]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" aria-labelledby="why-heading">
+      <div class="card-surface wide-card reveal">
+        <p class="eyebrow">The ALONETEC Standard</p>
+        <h2 id="why-heading">Why Choose Us</h2>
+        <div class="four-col">
+          <article class="pillar">
+            <span class="pillar-num">01</span>
+            <h3>Quality Craftsmanship</h3>
+            <p>[Editable: Highlight your tailoring standards and construction discipline.]</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">02</span>
+            <h3>Premium Materials</h3>
+            <p>[Editable: Detail the mills, natural fibers, and linings selected for each collection.]</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">03</span>
+            <h3>Attention to Detail</h3>
+            <p>[Editable: Describe seam finishing, closures, and quality inspection before delivery.]</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-num">04</span>
+            <h3>Customer-Focused Service</h3>
+            <p>[Editable: Share your consultation, fitting, and aftercare experience.]</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" aria-labelledby="gallery-heading">
+      <div class="section-head card-surface reveal">
+        <p class="eyebrow">Lookbook</p>
+        <h2 id="gallery-heading">Editorial Gallery</h2>
+        <p class="muted">Select any frame to preview in full.</p>
+      </div>
+      <div class="gallery-grid" id="gallery-grid">
+        <button type="button" class="gallery-item ratio-tall reveal" data-src="frames/010.webp" data-caption="Editorial Frame 01 — Sample">
+          <img src="frames/010.webp" alt="ALONETEC MILLS editorial look 1" loading="lazy">
+        </button>
+        <button type="button" class="gallery-item ratio-square reveal" data-src="frames/022.webp" data-caption="Editorial Frame 02 — Sample">
+          <img src="frames/022.webp" alt="ALONETEC MILLS editorial look 2" loading="lazy">
+        </button>
+        <button type="button" class="gallery-item ratio-wide reveal" data-src="frames/034.webp" data-caption="Editorial Frame 03 — Sample">
+          <img src="frames/034.webp" alt="ALONETEC MILLS editorial look 3" loading="lazy">
+        </button>
+        <button type="button" class="gallery-item ratio-tall reveal" data-src="frames/046.webp" data-caption="Editorial Frame 04 — Sample">
+          <img src="frames/046.webp" alt="ALONETEC MILLS editorial look 4" loading="lazy">
+        </button>
+        <button type="button" class="gallery-item ratio-square reveal" data-src="frames/058.webp" data-caption="Editorial Frame 05 — Sample">
+          <img src="frames/058.webp" alt="ALONETEC MILLS editorial look 5" loading="lazy">
+        </button>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="right" aria-labelledby="contact-heading">
+      <div class="card-surface contact-card reveal">
+        <p class="eyebrow">Inquiries</p>
+        <h2 id="contact-heading">Arrange a Fitting</h2>
+        <p class="contact-info">
+          <span>Email: <strong>[hello@alonetecmills.com]</strong></span><br>
+          <span>Phone: <strong>[+00 0000 000000]</strong></span><br>
+          <span>Studio: <strong>[Studio address &amp; opening hours]</strong></span>
+        </p>
+        <form id="contact-form" novalidate>
+          <label>
+            Name <span aria-hidden="true">*</span>
+            <input name="name" type="text" required autocomplete="name" placeholder="Your full name">
+          </label>
+          <label>
+            Email <span aria-hidden="true">*</span>
+            <input name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          </label>
+          <label>
+            Phone (optional)
+            <input name="phone" type="tel" autocomplete="tel" placeholder="+00 0000 000000">
+          </label>
+          <label>
+            Message <span aria-hidden="true">*</span>
+            <textarea name="message" rows="4" required placeholder="Tell us about your inquiry or preferred fitting date"></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Send Message</button>
+          <output id="form-status" role="status" aria-live="polite"></output>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="card-surface footer-card">
+      <div class="footer-brand">
+        <img src="logo.png" alt="ALONETEC MILLS logo" width="36" height="36">
+        <p class="mark">ALONETEC MILLS</p>
+        <p class="muted">Editorial fashion &amp; bespoke silhouettes. [Editable brand tagline]</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="#top">Home</a>
+        <a href="#collection">Collection</a>
+        <a href="#story">Our Story</a>
+        <a href="#craft">Craftsmanship</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="footer-meta">
+        <p>[hello@alonetecmills.com] &middot; [+00 0000 000000]</p>
+        <p>Social links: [Instagram — pending URL] &middot; [Pinterest — pending URL]</p>
+        <p><a href="#contact">Privacy Policy (on request)</a> &middot; <a href="#contact">Terms &amp; Conditions (on request)</a></p>
+        <p>&copy; 2026 ALONETEC MILLS. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button type="button" class="lightbox-close" aria-label="Close preview">&times;</button>
+    <img src="" alt="">
+    <p class="lightbox-caption"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
